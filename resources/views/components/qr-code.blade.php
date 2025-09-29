@@ -1,0 +1,1 @@
+{!! \SimpleSoftwareIO\QrCode\Facades\QrCode::size(100)->generate($data) !!}
